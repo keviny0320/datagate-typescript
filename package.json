@@ -29,6 +29,6 @@
     "type": "git",
     "url": "https://github.com/kevinyu/datagate-node"
   },
-  "homepage": "https://docs.datagate.dev",
+  "homepage": "https://docs.getdatagate.com",
   "license": "MIT"
 }

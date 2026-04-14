@@ -1,6 +1,6 @@
 # Datagate TypeScript SDK
 
-TypeScript/Node.js client for the [Datagate](https://datagate.dev) data marketplace API.
+TypeScript/Node.js client for the [Datagate](https://getdatagate.com) data marketplace API.
 
 ## Installation
 
@@ -35,7 +35,7 @@ for (const result of response.results) {
 
 ## Authentication
 
-Get your API key from the [Datagate dashboard](https://platform.datagate.dev). Pass it to the client:
+Get your API key from the [Datagate dashboard](https://platform.getdatagate.com). Pass it to the client:
 
 ```typescript
 const client = new DatagateClient({ apiKey: "dg_live_..." });
@@ -88,7 +88,7 @@ try {
 
 ## Documentation
 
-Full documentation at [docs.datagate.dev](https://docs.datagate.dev).
+Full documentation at [docs.getdatagate.com](https://docs.getdatagate.com).
 
 ## MCP Server
 

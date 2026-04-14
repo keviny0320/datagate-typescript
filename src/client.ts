@@ -27,7 +27,7 @@ export interface DatagateClientOptions {
   apiKey?: string;
   /** JWT access token. Provide this or apiKey. */
   accessToken?: string;
-  /** API base URL. Defaults to "https://api.datagate.dev". */
+  /** API base URL. Defaults to "https://api.getdatagate.com". */
   baseUrl?: string;
   /** Request timeout in milliseconds. Defaults to 30000. */
   timeout?: number;
@@ -59,7 +59,7 @@ export class DatagateClient {
     }
 
     const credential = apiKey ?? accessToken;
-    this.baseUrl = (baseUrl ?? "https://api.datagate.dev").replace(/\/+$/, "");
+    this.baseUrl = (baseUrl ?? "https://api.getdatagate.com").replace(/\/+$/, "");
     this.timeout = timeout ?? 30_000;
     this.headers = {
       Authorization: `Bearer ${credential}`,
