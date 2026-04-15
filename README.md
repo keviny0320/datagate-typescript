@@ -92,4 +92,5 @@ Full documentation at [docs.getdatagate.com](https://docs.getdatagate.com).
 
 ## MCP Server
 
-For AI agent integration via MCP, see [@datagate/mcp](https://github.com/kevinyu/datagate-mcp-typescript).
+For AI agent integration via MCP, see [@datagate/mcp](https://github.com/keviny0320/datagate-mcp-typescript).
+# datagate-typescript
